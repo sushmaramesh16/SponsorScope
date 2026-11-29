@@ -1,11 +1,11 @@
 {
-  "snapshot_date": "2026-11-28",
-  "fetched_at": "2026-11-28T18:59:20+00:00",
+  "snapshot_date": "2026-11-29",
+  "fetched_at": "2026-11-29T19:16:29+00:00",
   "boards": 313,
   "boards_ok": 313,
-  "postings_fetched": 33437,
-  "postings_in_scope": 5227,
-  "open_jobs": 5167,
+  "postings_fetched": 33446,
+  "postings_in_scope": 5225,
+  "open_jobs": 5165,
   "companies": 313,
   "employer_match": {
     "companies_matched": 246,
@@ -36,5 +36,5 @@
     "employers": 61934,
     "built_at": "2026-10-07T23:14:47+00:00"
   },
-  "exported_at": "2026-11-28T18:59:47+00:00"
+  "exported_at": "2026-11-29T19:16:48+00:00"
 }
