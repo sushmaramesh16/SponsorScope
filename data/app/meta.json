@@ -1,17 +1,17 @@
 {
-  "snapshot_date": "2026-12-17",
-  "fetched_at": "2026-12-17T17:14:52+00:00",
+  "snapshot_date": "2026-12-18",
+  "fetched_at": "2026-12-18T16:48:51+00:00",
   "boards": 313,
   "boards_ok": 313,
-  "postings_fetched": 33378,
-  "postings_in_scope": 5124,
-  "open_jobs": 5056,
+  "postings_fetched": 33247,
+  "postings_in_scope": 5094,
+  "open_jobs": 5027,
   "companies": 313,
   "employer_match": {
     "companies_matched": 246,
     "companies_total": 313,
     "company_match_rate": 0.7859,
-    "open_jobs_with_matched_employer": 0.8608,
+    "open_jobs_with_matched_employer": 0.8594,
     "blocked_false_matches": 3,
     "by_method": {
       "exact": 190,
@@ -20,7 +20,7 @@
       "blocked": 3
     }
   },
-  "history_rows": 9061,
+  "history_rows": 9119,
   "lca": {
     "source": "US DOL OFLC LCA Programs (H-1B, H-1B1, E-3) disclosure data",
     "source_page": "https://www.dol.gov/agencies/eta/foreign-labor/performance",
@@ -36,5 +36,5 @@
     "employers": 61934,
     "built_at": "2026-10-07T23:14:47+00:00"
   },
-  "exported_at": "2026-12-17T17:15:20+00:00"
+  "exported_at": "2026-12-18T16:49:18+00:00"
 }
