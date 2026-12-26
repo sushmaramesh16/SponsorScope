@@ -1,17 +1,17 @@
 {
-  "snapshot_date": "2026-12-25",
-  "fetched_at": "2026-12-25T17:49:04+00:00",
+  "snapshot_date": "2026-12-26",
+  "fetched_at": "2026-12-26T16:52:56+00:00",
   "boards": 313,
   "boards_ok": 313,
-  "postings_fetched": 33195,
-  "postings_in_scope": 5054,
-  "open_jobs": 4988,
+  "postings_fetched": 33187,
+  "postings_in_scope": 5052,
+  "open_jobs": 4986,
   "companies": 313,
   "employer_match": {
     "companies_matched": 246,
     "companies_total": 313,
     "company_match_rate": 0.7859,
-    "open_jobs_with_matched_employer": 0.8597,
+    "open_jobs_with_matched_employer": 0.8596,
     "blocked_false_matches": 3,
     "by_method": {
       "exact": 190,
@@ -36,5 +36,5 @@
     "employers": 61934,
     "built_at": "2026-10-07T23:14:47+00:00"
   },
-  "exported_at": "2026-12-25T17:49:19+00:00"
+  "exported_at": "2026-12-26T16:53:17+00:00"
 }
